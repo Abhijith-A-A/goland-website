@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>GO.Land — Where Golanis Get Together</title>
+  <meta name="description" content="GO.Land, the first family entertainment center in the Golan Heights, in Katzrin. Ten bowling lanes, 6-player VR arena, laser tag arena, Glatt kosher meat kitchen and bar." />
+  <meta name="theme-color" content="#1f1914" />
+
+  <!-- Google Fonts: Full Hebrew + Latin support -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Assistant:wght@400;500;600;700&family=Caveat:wght@600;700&family=DM+Mono:wght@400;500&family=Rubik:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Fixed Lodge Navigation -->
+  <header class="site-header" id="site-header" role="banner">
+    <div class="header-inner">
+      <div class="header-start">
+        <button class="burger-btn" id="burger-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-overlay">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <a class="brand-mark" id="brand-mark" href="#home" aria-label="GO.Land Home">
+          <span class="brand-circle" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none">
+              <circle cx="18" cy="18" r="16" stroke="currentColor" stroke-width="2" opacity="0.85"/>
+              <path d="M9 22 C13 15, 21 15, 27 22" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+              <circle cx="15" cy="12" r="2.2" fill="#e5b563"/>
+              <circle cx="21" cy="12" r="1.6" fill="#77a66e"/>
+            </svg>
+          </span>
+          <span class="brand-word">GO.Land</span>
+        </a>
+      </div>
+
+      <nav class="desktop-nav" id="desktop-nav" aria-label="Main navigation"></nav>
+
+      <div class="header-end">
+        <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch language">
+          <span class="lang-opt" data-lang="en">EN</span>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <span class="lang-opt" data-lang="he">עב</span>
+        </button>
+        <a class="btn btn-amber btn-nav-cta" id="nav-book-cta" href="#parties">Book Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-screen wipe-down mobile / lodge menu overlay -->
+  <div class="nav-overlay" id="nav-overlay" aria-hidden="true">
+    <div class="nav-overlay-inner">
+      <div class="nav-overlay-top">
+        <span class="nav-overlay-tagline" id="overlay-tagline">Where Golanis Get Together</span>
+        <span class="olive-sprig" aria-hidden="true">
+          <svg viewBox="0 0 64 20" fill="none">
+            <path d="M4 12 C22 10, 42 10, 60 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <ellipse cx="16" cy="7" rx="5.5" ry="2.6" transform="rotate(-24 16 7)" fill="currentColor"/>
+            <ellipse cx="28" cy="14.5" rx="5" ry="2.4" transform="rotate(20 28 14.5)" fill="currentColor"/>
+            <ellipse cx="38" cy="6.5" rx="5.5" ry="2.6" transform="rotate(-18 38 6.5)" fill="currentColor"/>
+            <ellipse cx="50" cy="14" rx="5" ry="2.3" transform="rotate(22 50 14)" fill="currentColor"/>
+          </svg>
+        </span>
+      </div>
+      <nav class="overlay-primary-nav" id="overlay-primary-nav" aria-label="All main pages"></nav>
+      <div class="overlay-secondary-wrap">
+        <nav class="overlay-secondary-nav" id="overlay-secondary-nav" aria-label="More pages"></nav>
+        <div class="overlay-actions">
+          <a class="btn btn-amber" id="overlay-book-btn" href="#parties">Book a Party</a>
+          <a class="btn btn-ghost" id="overlay-wa-btn" href="https://wa.me/972584976543" target="_blank" rel="noopener noreferrer">WhatsApp +972-58-497-6543</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main routed app container -->
+  <main id="app" tabindex="-1"></main>
+
+  <!-- Persistent Footer with Newsletter & Birthday Club -->
+  <footer class="site-footer" id="site-footer" role="contentinfo"></footer>
+
+  <!-- Persistent Floating WhatsApp Button -->
+  <a class="wa-fab" id="wa-fab" href="https://wa.me/972584976543" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp with GO.Land">
+    <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.86 9.86 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12a16.8 16.8 0 0 1-1.66-.61c-2.92-1.26-4.82-4.2-4.96-4.39-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.45.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.08.12.08.7-.16 1.38Z"/>
+    </svg>
+    <span class="wa-fab-text" id="wa-fab-text">WhatsApp</span>
+  </a>
+
+  <!-- Booking / Inquiry Preview Modal (for Wix Bookings placeholder fallback) -->
+  <div class="modal-backdrop" id="preview-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close modal">×</button>
+      <span class="brush-label" id="modal-badge">Wix Bookings Placeholder</span>
+      <h2 id="modal-title">Book at GO.Land</h2>
+      <p id="modal-body"></p>
+      <div class="modal-actions" id="modal-actions"></div>
+    </div>
+  </div>
+
+  <!-- Optional mp4box.js (only fetched inside worker if a real assets/walk.mp4 is configured) -->
+  <script src="data/site-config.js"></script>
+  <script src="js/walk-engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
